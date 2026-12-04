@@ -1,0 +1,16 @@
+# dependencies and generated native projects (rebuilt by the workflow)
+node_modules/
+android/
+ios/
+
+# build output
+*.apk
+*.aab
+build/
+.gradle/
+
+# misc
+.DS_Store
+Thumbs.db
+*.log
+.env
